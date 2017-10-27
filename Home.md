@@ -119,7 +119,7 @@ Let's repeat the search but this time using a coverage filter of 80%:
 ```bash
 rm -rf tmp/*
 mmseqs search MAGdb EUGUdb resultDB80 tmp --threads 8 -s 1 -c 0.8
-mmseqs convertalis MAGdb_50_rep EUGUdb resultDB80 resultDB80.m8
+mmseqs convertalis MAGdb EUGUdb resultDB80 resultDB80.m8
 ```
 
 Let's get the top hits with awk:
