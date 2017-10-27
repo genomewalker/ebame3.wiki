@@ -64,7 +64,7 @@ mmseqs createtsv MAGdb MAGdb MAGdb_clu MAGdb_clu.tsv
 
 We can convert this long tsv to a wide one:
 ```bash
-awk 'NF>1{a[$1] = a[$1]"\t"$2};END{for(i in a)print i"\t"a[i]}' MAGdb_clu.tsv > MAGdb_clu.tsv
+awk 'NF>1{a[$1] = a[$1]"\t"$2};END{for(i in a)print i"\t"a[i]}' MAGdb_clu.tsv > MAGdb_clu_wide.tsv
 ```
 
 Or we can get the representative sequences:
