@@ -105,20 +105,20 @@ mmseqs createindex EUGUdb
 
 Let's search:
 ```bash
-mmseqs search MAGdb_50_rep EUGUdb resultDB tmp --threads 8 -s 1
+mmseqs search MAGdb EUGUdb resultDB tmp --threads 8 -s 1
 ```
 
 > We are using -s 1 to do a fast search, in a real experiment increase -s
 
 Now let's get the results:
 ```bash
-mmseqs convertalis MAGdb_50_rep EUGUdb resultDB resultDB.m8
+mmseqs convertalis MAGdb EUGUdb resultDB resultDB.m8
 ```
 
 Let's repeat the search but this time using a coverage filter of 80%:
 ```bash
 rm -rf tmp/*
-mmseqs search MAGdb_50_rep EUGUdb resultDB80 tmp --threads 8 -s 1 -c 0.8
+mmseqs search MAGdb EUGUdb resultDB80 tmp --threads 8 -s 1 -c 0.8
 mmseqs convertalis MAGdb_50_rep EUGUdb resultDB80 resultDB80.m8
 ```
 
