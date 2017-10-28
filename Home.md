@@ -1,4 +1,4 @@
-# Illumintaing the dark side of the metagenomes with MMseqs2
+# Illuminating the dark side of the metagenomes with MMseqs2
 
 Here we are going to do is to use the MAGs from Delmont et al. 2107 to try to identify those **environmental unknowns** (eupc) that are present in the population genomes and can be classified as **population genomic unknowns** (pugc) and be candidates to become a **genomic unknown**. For this we will need:
 - [MMseqs2](https://github.com/soedinglab/mmseqs2): We will use the cluster and search modules. MMseqs2 wiki is full of information, have a look!
